@@ -1,0 +1,10 @@
+Una plataforma de participación ciudadana necesita una base de 
+datos para almacenar, organizar e historizar de forma segura las 
+propuestas y los votos de la comunidad. Requiere autenticación de 
+usuarios para validar la identidad real de los participantes, 
+evitando bots, cuentas falsas y garantizando que se cumpla el 
+principio democrático de "un ciudadano, un voto". Por último, la 
+protección de información es indispensable para blindar la 
+privacidad de los datos personales, evitar la alteración maliciosa
+de los resultados y generar la confianza necesaria para que la 
+ciudadanía se exprese libremente y sin temor a represalias.
